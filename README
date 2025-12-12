@@ -96,18 +96,6 @@ Table 3: UserSetting
 - Settings:
   Use the "Settings" tab to change theme color or font size — updates apply across all pages.
 
-* Stage 2 Requirements Fulfilled *
-
-| Requirement                                                         | Covered? | Where/How                            m      |
-|---------------------------------------------------------------------|----------|---------------------------------------------|
-| Database design documented (tables, PK, FK)                         | ✅       | Tables section above, code in models.py     |
-| Add/edit/delete data on main table                                  | ✅       | Views, forms, templates for Expense model   |
-| Filtering & reporting interface (dynamic, not hard-coded)           | ✅       | Reports tab: category, date, sort           |
-| Dynamic UI elements (dropdowns populated from DB)                   | ✅       | Report view/template; category dropdown     |
-| Demo of before/after report for CRUD                                | ✅       | Reports/live demo steps                     |
-| Clean, commented, readable code & docstrings                        | ✅       | Codebase organized (add more comments if needed)|
-| Responsive navigation/UI with Bootstrap tabs                        | ✅       | `base.html` and all main pages              |
-
 * License *
 
 For Educational Purposes Only; Any questions or clarifications about the code can be directed to the author.
